@@ -1,0 +1,74 @@
+{
+  "title": "Lab 04 - DNS, Service Discovery and Diagnostic Commands",
+  "description": "From kubectl grammar to CoreDNS, ClusterIP, EndpointSlices, kube-proxy and a real network request. Break a hostname and Service targetPort, diagnose them separately, repair and verify. Very small steps, plain English.",
+  "details": {
+    "intro": {
+      "text": "intro.md"
+    },
+    "steps": [
+      {
+        "title": "Read Kubernetes commands instead of memorizing them",
+        "text": "step1/text.md"
+      },
+      {
+        "title": "Create the namespace and learn -n",
+        "text": "step2/text.md",
+        "verify": "step2/verify.sh"
+      },
+      {
+        "title": "Write and explain the Deployment YAML",
+        "text": "step3/text.md",
+        "verify": "step3/verify.sh"
+      },
+      {
+        "title": "Apply, inspect and explain the Pod journey",
+        "text": "step4/text.md",
+        "verify": "step4/verify.sh"
+      },
+      {
+        "title": "Inspect the Pod labels using command variations",
+        "text": "step5/text.md"
+      },
+      {
+        "title": "Create a ClusterIP Service and read each port",
+        "text": "step6/text.md",
+        "verify": "step6/verify.sh"
+      },
+      {
+        "title": "Read EndpointSlices: which Pod IPs are ready?",
+        "text": "step7/text.md",
+        "verify": "step7/verify.sh"
+      },
+      {
+        "title": "Create a toolbox Pod and independently test DNS and HTTP",
+        "text": "step8/text.md",
+        "verify": "step8/verify.sh"
+      },
+      {
+        "title": "Break DNS safely and diagnose what the error proves",
+        "text": "step9/text.md"
+      },
+      {
+        "title": "Confirm healthy Service networking before another fault",
+        "text": "step10/text.md",
+        "verify": "step10/verify.sh"
+      },
+      {
+        "title": "Break the targetPort and separate DNS from connectivity",
+        "text": "step11/text.md",
+        "verify": "step11/verify.sh"
+      },
+      {
+        "title": "Fix, prove recovery and compare diagnostic commands",
+        "text": "step12/text.md",
+        "verify": "step12/verify.sh"
+      }
+    ],
+    "finish": {
+      "text": "finish.md"
+    }
+  },
+  "backend": {
+    "imageid": "kubernetes-kubeadm-2nodes"
+  }
+}
