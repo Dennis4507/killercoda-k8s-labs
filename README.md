@@ -8,6 +8,7 @@ Hands-on Kubernetes failure labs for [Killercoda](https://killercoda.com). Each 
 | [02-pods-wont-start](02-pods-wont-start) | `ImagePullBackOff` and `CrashLoopBackOff`: status, Events, logs, exit codes |
 | [03-stuck-rolling-update](03-stuck-rolling-update) | `Pending` Pod and a deadlocked rolling update: CPU requests vs usage, `maxSurge`, right-sizing |
 | [04-dns-service-discovery](04-dns-service-discovery) | Detailed kubectl commands, CoreDNS, ClusterIP, EndpointSlices, wrong Service names, targetPort failures and recovery |
+| [04.1-service-outage](04.1-service-outage) | **Independent assessment:** preconfigured Kubernetes application with an intentional Service outage. Diagnose, repair and verify without a guided solution |
 
 ## Adding a lab
 
