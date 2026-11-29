@@ -1,0 +1,23 @@
+{
+  "title": "Lab 04.1 — Independent Assessment: Service Outage",
+  "description": "A pre-built Kubernetes application is unreachable. Investigate DNS, Service configuration, EndpointSlices and Pod health. Fix the root cause without step-by-step instructions.",
+  "details": {
+    "intro": {
+      "text": "intro.md",
+      "background": "background.sh"
+    },
+    "steps": [
+      {
+        "title": "Investigate, repair and verify",
+        "text": "step1/text.md",
+        "verify": "step1/verify.sh"
+      }
+    ],
+    "finish": {
+      "text": "finish.md"
+    }
+  },
+  "backend": {
+    "imageid": "kubernetes-kubeadm-2nodes"
+  }
+}
