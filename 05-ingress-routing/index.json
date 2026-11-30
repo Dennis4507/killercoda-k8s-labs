@@ -1,0 +1,74 @@
+{
+  "title": "Lab 05 — Ingress, Reverse Proxy and Load Balancing",
+  "description": "Build Nginx and HTTP API Services, install a lab-sized Traefik Ingress controller, learn Host-based routing and external traffic paths, break an Ingress backend and repair it. Twelve carefully explained steps.",
+  "details": {
+    "intro": {
+      "text": "intro.md"
+    },
+    "steps": [
+      {
+        "title": "Meet the cluster and find an Ingress controller",
+        "text": "step1/text.md"
+      },
+      {
+        "title": "Make the namespace and describe the traffic journey",
+        "text": "step2/text.md",
+        "verify": "step2/verify.sh"
+      },
+      {
+        "title": "Create two real applications using YAML",
+        "text": "step3/text.md",
+        "verify": "step3/verify.sh"
+      },
+      {
+        "title": "Apply YAML and see who creates the Pods",
+        "text": "step4/text.md",
+        "verify": "step4/verify.sh"
+      },
+      {
+        "title": "Prove both ClusterIP Services work before Ingress",
+        "text": "step5/text.md",
+        "verify": "step5/verify.sh"
+      },
+      {
+        "title": "Install Traefik—the program that actually routes requests",
+        "text": "step6/text.md",
+        "verify": "step6/verify.sh"
+      },
+      {
+        "title": "Create two Ingress rules and trace their meaning",
+        "text": "step7/text.md",
+        "verify": "step7/verify.sh"
+      },
+      {
+        "title": "Send traffic through Traefik and compare two destinations",
+        "text": "step8/text.md",
+        "verify": "step8/verify.sh"
+      },
+      {
+        "title": "Explain external traffic, DNS, NodePort and cloud load balancers",
+        "text": "step9/text.md"
+      },
+      {
+        "title": "Diagnose an incorrect HTTP Host header",
+        "text": "step10/text.md"
+      },
+      {
+        "title": "Break an Ingress backend and collect the evidence",
+        "text": "step11/text.md",
+        "verify": "step11/verify.sh"
+      },
+      {
+        "title": "Repair, verify both routes and learn the full command playbook",
+        "text": "step12/text.md",
+        "verify": "step12/verify.sh"
+      }
+    ],
+    "finish": {
+      "text": "finish.md"
+    }
+  },
+  "backend": {
+    "imageid": "kubernetes-kubeadm-2nodes"
+  }
+}
