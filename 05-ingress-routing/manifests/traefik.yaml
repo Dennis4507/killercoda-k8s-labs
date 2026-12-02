@@ -12,7 +12,7 @@ metadata:
   name: lab05-traefik-reader
 rules:
   - apiGroups: [""]
-    resources: ["services", "endpoints", "secrets"]
+    resources: ["nodes", "services", "endpoints", "secrets"]
     verbs: ["get", "list", "watch"]
   - apiGroups: ["discovery.k8s.io"]
     resources: ["endpointslices"]
