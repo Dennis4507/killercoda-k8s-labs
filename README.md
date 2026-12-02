@@ -10,6 +10,7 @@ Hands-on Kubernetes failure labs for [Killercoda](https://killercoda.com). Each 
 | [04-dns-service-discovery](04-dns-service-discovery) | Detailed kubectl commands, CoreDNS, ClusterIP, EndpointSlices, wrong Service names, targetPort failures and recovery |
 | [04.1-service-outage](04.1-service-outage) | **Independent assessment:** preconfigured Kubernetes application with an intentional Service outage. Diagnose, repair and verify without a guided solution |
 | [05-ingress-routing](05-ingress-routing) | **Guided Lab 05:** Ingress controller, Traefik reverse proxy, NodePort, Host-based routing and route repair |
+| [06-cross-node-networking](06-cross-node-networking) | **Guided Lab 06:** Two Pods on different Nodes, Cilium datapath, direct Pod IP vs ClusterIP Service, NetworkPolicy failure and repair |
 
 ## Adding a lab
 
