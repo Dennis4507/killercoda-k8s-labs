@@ -1,0 +1,23 @@
+{
+  "title": "Lab 05.1 — Independent Assessment: API route unavailable",
+  "description": "A working Nginx site and API sit behind Traefik, but clients cannot reach one route. Investigate and fix one hidden Ingress configuration fault without guided solution commands.",
+  "details": {
+    "intro": {
+      "text": "intro.md",
+      "background": "background.sh"
+    },
+    "steps": [
+      {
+        "title": "Investigate and restore API routing",
+        "text": "step1/text.md",
+        "verify": "step1/verify.sh"
+      }
+    ],
+    "finish": {
+      "text": "finish.md"
+    }
+  },
+  "backend": {
+    "imageid": "kubernetes-kubeadm-2nodes"
+  }
+}
