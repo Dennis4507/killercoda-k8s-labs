@@ -1,0 +1,73 @@
+{
+  "title": "Lab 06 — Cross-Node Kubernetes Networking with Cilium",
+  "description": "Put client and Nginx server on different Kubernetes Nodes. Inspect Node and Pod IPs, Cilium and routing modes, test direct Pod and Service traffic, intentionally block traffic with NetworkPolicy, diagnose and repair. Detailed beginner-friendly 12 steps.",
+  "details": {
+    "intro": {
+      "text": "intro.md"
+    },
+    "steps": [
+      {
+        "title": "Meet the Nodes: physical network versus Pod network",
+        "text": "step1/text.md"
+      },
+      {
+        "title": "Create a safe namespace and understand placement",
+        "text": "step2/text.md",
+        "verify": "step2/verify.sh"
+      },
+      {
+        "title": "Write two Pod manifests pinned to different Nodes",
+        "text": "step3/text.md",
+        "verify": "step3/verify.sh"
+      },
+      {
+        "title": "Deploy Pods and prove they are on different Nodes",
+        "text": "step4/text.md",
+        "verify": "step4/verify.sh"
+      },
+      {
+        "title": "Test a direct Pod-IP request across the Nodes",
+        "text": "step5/text.md",
+        "verify": "step5/verify.sh"
+      },
+      {
+        "title": "Inspect Node IPs, Pod IPs and the Cilium network mode",
+        "text": "step6/text.md"
+      },
+      {
+        "title": "Add a Service and compare Pod-IP versus ClusterIP traffic",
+        "text": "step7/text.md",
+        "verify": "step7/verify.sh"
+      },
+      {
+        "title": "Trace Pod-IP, Service-IP and DNS as separate tests",
+        "text": "step8/text.md"
+      },
+      {
+        "title": "Block only the server with a NetworkPolicy",
+        "text": "step9/text.md",
+        "verify": "step9/verify.sh"
+      },
+      {
+        "title": "Diagnose the policy rather than blaming Cilium",
+        "text": "step10/text.md"
+      },
+      {
+        "title": "Remove the restrictive policy and prove recovery",
+        "text": "step11/text.md",
+        "verify": "step11/verify.sh"
+      },
+      {
+        "title": "Review cross-Node packet travel and the investigation playbook",
+        "text": "step12/text.md",
+        "verify": "step12/verify.sh"
+      }
+    ],
+    "finish": {
+      "text": "finish.md"
+    }
+  },
+  "backend": {
+    "imageid": "kubernetes-kubeadm-2nodes"
+  }
+}
