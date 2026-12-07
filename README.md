@@ -19,3 +19,7 @@ Each scenario folder holds `index.json`, `intro.md`, `stepN/text.md` with an opt
 ## Connecting to Killercoda
 
 Add this repo (branch `main`) on killercoda.com/creator/repository, add the shown Deploy Key under the GitHub repo's Settings > Deploy keys, and add the shown webhook under Settings > Webhooks.
+
+### Lab 06.1 — Independent cross-node incident
+
+[Open Lab 06.1: Safari API cross-node timeout](06.1-cross-node-incident) — Investigate a preconfigured two-node client-to-backend outage; preserve network restrictions and verify restoration.
