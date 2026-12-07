@@ -1,0 +1,23 @@
+{
+  "title": "Lab 06.1 — Independent Assessment: Cross-Node API Timeout",
+  "description": "A running API Pod cannot be reached from a client on another node. Diagnose independently and restore connectivity without weakening all isolation.",
+  "details": {
+    "intro": {
+      "text": "intro.md",
+      "background": "background.sh"
+    },
+    "steps": [
+      {
+        "title": "Investigate cross-node timeout and repair safely",
+        "text": "step1/text.md",
+        "verify": "step1/verify.sh"
+      }
+    ],
+    "finish": {
+      "text": "finish.md"
+    }
+  },
+  "backend": {
+    "imageid": "kubernetes-kubeadm-2nodes"
+  }
+}
